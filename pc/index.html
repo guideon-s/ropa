@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DR CLUB — DROP SOX</title>
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/dr-club.css" />
+</head>
+<body class="dr-app">
+  <div class="dr-backdrop-bg"></div>
+
+  <div class="dr-drawer-backdrop" id="dr-drawer-backdrop"></div>
+  <aside class="dr-drawer" id="dr-drawer" aria-label="Menú principal">
+    <div class="dr-drawer-head">
+      <strong>DR CLUB</strong>
+      <button class="dr-menu-btn" id="dr-close-drawer" type="button" aria-label="Cerrar menú">✕</button>
+    </div>
+    <nav class="dr-drawer-links">
+      <button class="dr-nav-item activo" data-filtro="todos" type="button">Todos</button>
+      <button class="dr-nav-item" data-filtro="hoodies" type="button">Suéter / Hoodies</button>
+      <button class="dr-nav-item" data-filtro="camisas" type="button">Camisas / Playeras</button>
+      <a class="dr-nav-item" href="https://www.instagram.com/d.r_club/" target="_blank" rel="noopener">Página oficial (@d.r_club)</a>
+    </nav>
+    <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--line);">
+      <span class="dr-cat">UBICACIÓN</span>
+      <p style="margin:4px 0 0;font-size:0.84rem;color:var(--muted);">Entregas en todo Tijuana, Baja California.</p>
+    </div>
+  </aside>
+
+  <header class="dr-topbar">
+    <div class="dr-topbar-inner">
+      <div class="dr-left">
+        <button class="dr-menu-btn" id="dr-open-drawer" type="button" aria-label="Abrir menú">☰</button>
+        <div class="dr-brand">
+          <span class="dr-mark"><img src="../img/logo.jpeg" alt="Logo DR CLUB" /></span>
+          <div>
+            <h1 class="dr-brand-name">DR CLUB</h1>
+            <p class="dr-brand-sub">@d.r_club · $600 · Tijuana, B.C.</p>
+          </div>
+        </div>
+      </div>
+
+      <a class="dr-btn-ghost" href="https://www.instagram.com/d.r_club/" target="_blank" rel="noopener">
+        Página oficial
+      </a>
+    </div>
+  </header>
+
+  <main class="dr-main">
+    <div class="dr-hero-strip">
+      <div>
+        <span class="dr-cat">LOOKBOOK URBANO · GRIS + NEGRO · TIJUANA, B.C.</span>
+        <h2>DROP SOX</h2>
+      </div>
+      <p style="margin:0;font-size:0.84rem;color:var(--muted);">Entregas en todo Tijuana, Baja California</p>
+    </div>
+
+    <div class="dr-chips">
+      <button class="dr-chip activo" data-filtro="todos" type="button">Todos</button>
+      <button class="dr-chip" data-filtro="hoodies" type="button">Suéter / Hoodies</button>
+      <button class="dr-chip" data-filtro="camisas" type="button">Camisas / Playeras</button>
+    </div>
+
+    <section class="dr-grid" id="dr-grid" aria-live="polite"></section>
+  </main>
+
+  <div class="dr-modal" id="modal-ficha" aria-hidden="true">
+    <div class="dr-modal-card">
+      <button class="dr-close" id="cerrar-ficha" type="button" aria-label="Cerrar">✕</button>
+      <div class="dr-modal-pair">
+        <img id="ficha-gris" src="" alt="" />
+        <img id="ficha-negro" src="" alt="" />
+      </div>
+      <div class="dr-meta-top">
+        <h3 id="ficha-titulo"></h3>
+        <span class="dr-price" id="ficha-precio"></span>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.84rem;color:var(--muted);">Entregas en todo Tijuana, Baja California.</p>
+      <div class="dr-actions" style="margin-top:14px;">
+        <button class="dr-btn" id="ficha-adquirir" type="button" style="grid-column:1 / -1;">Adquirir</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="dr-modal" id="modal-adquirir" aria-hidden="true">
+    <div class="dr-modal-card narrow">
+      <button class="dr-close" id="cerrar-adquirir" type="button" aria-label="Cerrar">✕</button>
+      <span class="dr-cat">INSTAGRAM DM</span>
+      <h3 style="margin:6px 0 4px;">Adquirir prenda</h3>
+      <p id="adq-resumen" style="margin:0 0 12px;color:var(--muted);"></p>
+      <pre class="dr-msg-box" id="adq-msg"></pre>
+      <div class="dr-actions" style="margin-top:12px;">
+        <button class="dr-btn-ghost" id="copiar-msg" type="button">Copiar mensaje</button>
+        <a class="dr-btn" id="ir-insta" href="https://www.instagram.com/d.r_club/" target="_blank" rel="noopener">Ir a Instagram</a>
+      </div>
+      <p class="dr-status" id="adq-status"></p>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initCatalogoDR } from "../js/catalogo.js";
+    initCatalogoDR();
+  </script>
+</body>
+</html>

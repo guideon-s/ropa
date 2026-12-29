@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DR CLUB</title>
+  <link rel="icon" href="data:," />
+  <script>
+    (function () {
+      const esMovil = window.matchMedia("(max-width: 768px)").matches;
+      window.location.replace(esMovil ? "./movil/index.html" : "./pc/index.html");
+    })();
+  </script>
+</head>
+<body style="background:#060a12;color:#dce6f2;font-family:sans-serif;display:grid;place-items:center;height:100dvh;margin:0;">
+  <p>Cargando DR CLUB...</p>
+</body>
+</html>
